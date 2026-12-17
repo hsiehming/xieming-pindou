@@ -94,4 +94,5 @@ public class Main {
         UIManager.put("OptionPane.yesButtonText", "是");
         UIManager.put("OptionPane.noButtonText", "否");
     }
+
 }
